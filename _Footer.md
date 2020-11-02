@@ -1,1 +1,1 @@
-Since you seem curious about the library, come and [Get Started](https://github.com/solaristudio/react-on-show/wiki/Standard-Version)🌟
+<pre>You can <a href="https://github.com/solaristudio/react-on-show">🌟</a> this library for showing your support. Or open a new <a href="https://github.com/solaristudio/react-on-show/issues">issue</a> and let me know your suggestions for the library.</pre>
