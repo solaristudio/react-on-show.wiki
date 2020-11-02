@@ -13,4 +13,4 @@ function Cube() {
   )
 }
 ```
-<a href="https://scrimba.com/scrim/cQRD2Qcr"><img src="https://github.com/solaristudio/react-on-show/blob/main/assets/scrimba-button.png" alt="Scrimba" /></a>
+<a href="https://scrimba.com/scrim/cQRD2Qcr"><img src="https://github.com/solaristudio/react-on-show/blob/main/assets/scrimba-button-blue.png" alt="Scrimba" /></a>
