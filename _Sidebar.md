@@ -8,3 +8,10 @@
 * [Minimal Version](https://github.com/solaristudio/react-on-show/wiki/Minimal-Version)
 * [Which One Should I Use?](https://github.com/solaristudio/react-on-show/wiki/Which-One-Should-I-Use?)
 
+## **`API Reference`**
+* ### `Standard`
+    * [onShow](https://github.com/solaristudio/react-on-show/wiki/onShow-Standard)
+    * [OnShow](https://github.com/solaristudio/react-on-show/wiki/OnShow-Standard)
+* ### `Minimal`
+    * [onShow](https://github.com/solaristudio/react-on-show/wiki/onShow-Minimal)
+    * [OnShow](https://github.com/solaristudio/react-on-show/wiki/OnShow-Minimal)
