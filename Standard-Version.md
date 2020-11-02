@@ -14,4 +14,4 @@ function Main() {
   )
 }
 ```
-<a href="https://scrimba.com/scrim/cNkGQLfL"><img src="https://github.com/solaristudio/react-on-show/blob/main/assets/scrimba-button.png" alt="Scrimba" /></a>
+<a href="https://scrimba.com/scrim/cNkGQLfL"><img src="https://github.com/solaristudio/react-on-show/blob/main/assets/scrimba-button-blue.png" alt="Scrimba" /></a>
