@@ -1,0 +1,1 @@
+Since you seem curious about the library, come and [Get Started](https://github.com/solaristudio/react-on-show/wiki/Standard-Version)🌟
